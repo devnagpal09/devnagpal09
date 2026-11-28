@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Dev Nagpal
 
-<!--
-**devnagpal09/devnagpal09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Master of Cyber Security student at RMIT University, Melbourne, building skills in SOC operations and incident response.
 
-Here are some ideas to get you started:
+## About me
+- Master of Cyber Security, RMIT University (started July 2026)
+- Bachelor of Engineering, Computer Science and Engineering (2025)
+- Google Cybersecurity Certificate
+- Looking for entry-level IT support or junior SOC roles to start my career
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm working on
+- Building a SOC home lab with Wazuh and Kali Linux
+- Studying for CompTIA Security+
+- Practising on TryHackMe
+
+## Projects
+Write-ups from my labs will appear here as I complete them.
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/dev-nagpal-9374a2326/
